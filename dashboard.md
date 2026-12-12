@@ -4,7 +4,7 @@
 
 ## 当前版本入口
 
-本看板原有诊断形成于 2026-09-14。MS-LightCD 后续稿件统一从 [知识库稿件目录](/Users/insistgang/Documents/knowledge/02-Thesis/小论文-计算机工程-MS-LightCD) 查看，已核实存在 [10 月 4 日合并稿](/Users/insistgang/Documents/knowledge/02-Thesis/小论文-计算机工程-MS-LightCD/MS-LightCD-merged-20261004.docx) 和 [10 月 7 日文献修订候选](/Users/insistgang/Documents/knowledge/02-Thesis/小论文-计算机工程-MS-LightCD/MS-LightCD-literature-revised-20261007.docx)。本次只核对路径与版本标签，没有重新审稿或核实投稿状态。
+历史诊断形成于 2026-09-14，后续稿件在本机单独维护。
 
 以下结论保留为 9 月 14 日历史记录；“有条件可投”和“终读完成”只对应当时版本，不能直接套用到后续候选稿。
 
@@ -13,7 +13,6 @@
 | 优先级 | 事项 | 阻塞 |
 |--------|------|------|
 | 1 | MS-LightCD：改稿与终读已全部完成，待系统投稿 | 未授权不上传 |
-| 2 | 尹纪元 17:54 稿：GMM 已改；摘要/0.03ms/70–279× 未改 | 换 E1 延迟与摘要后才能送审 |
 | 3 | E-PAS：先填 A | 未建档 |
 | 4 | 违建：修标完成后再建档 | 数据未冻结 |
 
@@ -22,7 +21,6 @@
 | 稿 | A | B | C | 判决 | 下一步 |
 |----|---|---|---|------|--------|
 | [MS-LightCD](papers/MS-LightCD/README.md) | 已填 | 已填 | 已填 | **有条件可投** G2《计算机工程》 | 改稿终读已完成，待授权投稿 |
-| [Jiyuan-NIDS](papers/Jiyuan-NIDS/README.md) | 已填 | 已更新 | 已更新 | **有条件可投**《计算机应用研究》 | 换 E1 表、降摘要、对齐教师/GMM |
 | E-PAS | 空 | 空 | 空 | 禁止先选下一本 SCI | `./scripts/new-paper.sh E-PAS` |
 | 违建 | 空 | 空 | 空 | 不可投 | T-011 / v1.0 后再建 |
 

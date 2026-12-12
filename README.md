@@ -8,9 +8,9 @@
 
 | | |
 |--|--|
-| 本地 | `/Users/insistgang/Desktop/个人工具/PaperStudio` |
+| 本地 | 在本机项目目录中维护，个人稿件单独保存 |
 | 状态 | [dashboard.md](dashboard.md) |
-| 当前稿 | [MS-LightCD](papers/MS-LightCD/README.md) · [尹纪元 NIDS](papers/Jiyuan-NIDS/README.md) |
+| 当前稿 | [MS-LightCD](papers/MS-LightCD/README.md) |
 
 ---
 
