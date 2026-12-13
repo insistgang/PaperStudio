@@ -40,11 +40,25 @@ PaperStudio/
 └── scripts/new-paper.sh
 ```
 
-新建一篇：
+## 60 秒本地体验
+
+无需模型密钥、网络或论文正文。需要 Bash 和标准 Unix 工具；下面生成空白档案，不生成科学结果。
+
+新建一篇（短名使用字母、数字、下划线、连字符，首位为字母或数字）：
 
 ```bash
-./scripts/new-paper.sh SHORT_NAME
+./scripts/new-paper.sh Demo-Review
 ```
+
+打开 `papers/Demo-Review/README.md`，按 A → B → C 阅读填写位。脚本会填好档案 ID 和日期，并修正档案内的规则链接；已有档案会被拒绝覆盖。所有指标仍须附来源，无证据时保留【待核验】。演示档案仅供本地体验，请勿把私人论文正文或路径提交到公开仓库。
+
+验证入口（Python 3 标准库，无第三方依赖）：
+
+```bash
+python3 -m unittest discover -s tests -v
+```
+
+测试在临时目录验证真实脚本，包括从其他目录调用、模板链接、日期、拒绝覆盖与非法路径。
 
 ---
 
