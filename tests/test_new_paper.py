@@ -39,6 +39,12 @@ class NewPaperTests(unittest.TestCase):
         self.assertNotEqual(self.run_script("Demo-2026").returncode, 0)
         self.assertEqual(before, {p.name: p.read_bytes() for p in dossier.iterdir()})
 
+    def test_chinese_project_name(self):
+        result = self.run_script("大论文-变化检测")
+        self.assertEqual(result.returncode, 0, result.stderr)
+        text = (self.root / "papers/大论文-变化检测/A-解剖.md").read_text()
+        self.assertIn('paper_id: "大论文-变化检测"', text)
+
     def test_rejects_unsafe_or_ambiguous_names_before_writing(self):
         for args in [(), ("../outside",), ("a/b",), ("-option",), ("a b",),
                      (".",), ("demo", "extra")]:

@@ -2,7 +2,7 @@
 set -euo pipefail
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 NAME="${1:-}"
-if [[ $# -ne 1 || ! "$NAME" =~ ^[A-Za-z0-9][A-Za-z0-9_-]*$ ]]; then
+if [[ $# -ne 1 || ! "$NAME" =~ ^[[:alnum:]][[:alnum:]_-]*$ ]]; then
   echo "usage: $0 SHORT_NAME (letters, digits, underscore, hyphen; start with a letter or digit)" >&2
   exit 1
 fi
